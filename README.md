@@ -1,0 +1,1 @@
+Parses Envoy port-forwarding access rules from a YAML file, collapses adjacent duplicate upstream hops, and emits compact JSON.
